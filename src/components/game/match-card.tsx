@@ -17,6 +17,7 @@ import { Wand2, Loader2, Check, X, Minus } from 'lucide-react';
 import type { Match } from '@/lib/data';
 import type { Prediction } from '@/lib/actions';
 import { fetchPredictionInsights } from '@/lib/actions';
+import { Avatar, AvatarImage } from '../ui/avatar';
 
 type MatchCardProps = {
   match: Match;
@@ -129,12 +130,16 @@ export function MatchCard({ match, onSwipe, isTop, result }: MatchCardProps) {
           <CardContent className="flex-1 flex flex-col items-center justify-center text-center p-6 space-y-4">
             <div className="flex items-center justify-around w-full">
               <div className="flex flex-col items-center space-y-2 w-1/3">
-                <AvatarImage src={match.homeTeam.logo} alt={match.homeTeam.name} className="w-20 h-20 rounded-full border-4 border-white dark:border-gray-900" data-ai-hint="team logo" />
+                <Avatar className="w-20 h-20 rounded-full border-4 border-white dark:border-gray-900">
+                  <AvatarImage src={match.homeTeam.logo} alt={match.homeTeam.name} data-ai-hint="team logo" />
+                </Avatar>
                 <h3 className="font-bold text-lg text-center">{match.homeTeam.name}</h3>
               </div>
               <p className="text-4xl font-bold font-headline text-muted-foreground">vs</p>
               <div className="flex flex-col items-center space-y-2 w-1/3">
-                <AvatarImage src={match.awayTeam.logo} alt={match.awayTeam.name} className="w-20 h-20 rounded-full border-4 border-white dark:border-gray-900" data-ai-hint="team logo" />
+                <Avatar className="w-20 h-20 rounded-full border-4 border-white dark:border-gray-900">
+                  <AvatarImage src={match.awayTeam.logo} alt={match.awayTeam.name} data-ai-hint="team logo" />
+                </Avatar>
                 <h3 className="font-bold text-lg text-center">{match.awayTeam.name}</h3>
               </div>
             </div>
