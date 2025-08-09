@@ -1,4 +1,4 @@
-import { GoogleLoginButton } from '@/components/auth/google-login-button';
+import { GuestLoginButton } from '@/components/auth/guest-login-button';
 import { SoccerBallIcon } from '@/components/icons/soccer-ball-icon';
 
 export default function Home() {
@@ -15,7 +15,7 @@ export default function Home() {
           The ultimate soccer prediction game. Swipe right for a home win, left for away, or up for a draw.
         </p>
         <div className="flex justify-center pt-4">
-          <GoogleLoginButton />
+          <GuestLoginButton />
         </div>
         <p className="text-xs text-muted-foreground/80 pt-8">
           Climb the leaderboards and become a prediction legend.
